@@ -1,0 +1,23 @@
+.redRectangle {
+    width: 600px; 
+    height: 200px;
+    background-color: red;
+}
+
+.whiteRectangleInRed {
+    width: 100px;
+    height: 100px;
+    background-color: gray;
+}
+
+.blueRectangle {
+    width: 300px;
+    height: 400px;
+    background-color: blue;
+}
+
+.whiteRectangleInBlue {
+    width: 100px;
+    height: 250px;
+    background-color: gray;
+}
